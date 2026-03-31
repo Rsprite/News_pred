@@ -1,0 +1,10 @@
+telethon
+PySocks
+polars
+pydantic
+python-dotenv
+# IANA time zones for zoneinfo on Windows (Europe/Moscow, etc.)
+tzdata
+# Optional for the RAG loading step:
+# chromadb
+# langchain-openai
